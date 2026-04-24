@@ -15,6 +15,7 @@ This project explores a universal TV controller built on the Arduino Ventuno MCU
 - Flipper Zero interface for IR/Bluetooth output
 - Optional Python program for gesture recognition acceleration
 - Modular architecture for community extension
+- Algorithmic timeout for selection 0-1000ms or more
 
 ---
 
